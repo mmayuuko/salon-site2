@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salon Lumière</title>
+  <meta name="description" content="シンプルで清潔感のある美容サロンのLPサンプル" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <div class="logo">Salon <span>Lumière</span></div>
+    <nav id="nav" class="nav">
+      <a href="#services">メニュー</a>
+      <a href="#pricing">料金</a>
+      <a href="#about">当サロン</a>
+      <a href="#contact" class="cta">予約・お問い合わせ</a>
+    </nav>
+    <button aria-label="menu" class="menu" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>肌も気持ちも、<br class="br-sm" />すっと軽く。</h1>
+      <p>忙しい毎日に、ひと呼吸。心地よい施術と確かな結果を。</p>
+      <a href="#contact" class="btn-primary">今すぐ予約</a>
+    </div>
+  </section>
+
+  <section id="services" class="container section">
+    <h2>メニュー</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>フェイシャル</h3>
+        <p>やさしいピーリングと保湿で、つや肌へ。</p>
+      </div>
+      <div class="card">
+        <h3>ボディケア</h3>
+        <p>肩こり・脚のだるさに。すっきり軽い体へ。</p>
+      </div>
+      <div class="card">
+        <h3>ヘッドスパ</h3>
+        <p>睡眠の質を高めたい方に。頭皮からリフレッシュ。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="container section">
+    <h2>料金</h2>
+    <div class="grid pricing">
+      <div class="card">
+        <h3>ライト</h3>
+        <p class="price">¥4,980</p>
+        <ul>
+          <li>フェイシャル 30分</li>
+          <li>保湿パック</li>
+          <li>ホームケアアドバイス</li>
+        </ul>
+      </div>
+      <div class="card featured">
+        <h3>スタンダード</h3>
+        <p class="price">¥7,980</p>
+        <ul>
+          <li>フェイシャル 60分</li>
+          <li>デコルテケア</li>
+          <li>ヘッドリリース</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>プレミアム</h3>
+        <p class="price">¥12,800</p>
+        <ul>
+          <li>オーダーメイド 90分</li>
+          <li>高保湿導入</li>
+          <li>アフターカウンセリング</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="container section">
+    <h2>当サロンについて</h2>
+    <p>Salon Lumièreは「通いやすい価格で、確かな結果」を大切にしています。無理な勧誘は一切ありません。初めての方もお気軽にどうぞ。</p>
+  </section>
+
+  <section id="contact" class="container section contact">
+    <h2>予約・お問い合わせ</h2>
+    <p>ご予約は<a href="mailto:info@example.com">info@example.com</a>またはInstagramから。</p>
+    <form onsubmit="alert('デモのため送信は行われません'); return false;">
+      <input type="text" name="name" placeholder="お名前" required />
+      <input type="email" name="email" placeholder="メールアドレス" required />
+      <textarea name="message" placeholder="ご要件" rows="4" required></textarea>
+      <button type="submit" class="btn-primary">送信</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="container">
+      <small>© <span id="year"></span> Salon Lumière</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
